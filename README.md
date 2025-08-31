@@ -3,6 +3,8 @@
 This project is a **fitness center promotional website** built with HTML, CSS, and JavaScript. It is fully **responsive** and optimized for mobile devices. 
 
 ---
+## 🔗 Live Demo
+You can check the live version of this project here: [Live Site](https://tiny-selkie-bc63c7.netlify.app/)
 
 ##  Features
 
@@ -107,7 +109,7 @@ This project is a **fitness center promotional website** built with HTML, CSS, a
 - Add cart functionality for products.
 - Connect the contact form to a backend service.
 - Create additional pages (blog, trainer details, pricing plans).
-
+  
 
 ## 📸 Screenshots
 
